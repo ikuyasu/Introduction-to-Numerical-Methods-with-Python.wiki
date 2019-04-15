@@ -1,5 +1,6 @@
 ## Run Python shell with the script file loaded on Terminal
-```
+
+```bash
 >>>python -i filename.py
 ```
 
