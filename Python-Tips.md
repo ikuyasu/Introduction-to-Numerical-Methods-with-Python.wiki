@@ -8,4 +8,6 @@ $python -i filename.py
 The three greater-than sign is the prompt of the next command in the python shell. 
 
 ## Reload the Script in REPL
-```from filename import *```
+```python
+from filename import *
+```
