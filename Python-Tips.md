@@ -5,4 +5,7 @@ $python -i filename.py
 ```
 
 ## Triple greater-than sign (>>>)
-The three greater-than sign is the prompt the next command in the python shell. 
+The three greater-than sign is the prompt of the next command in the python shell. 
+
+## Reload the Script in REPL
+```from filename import *```
