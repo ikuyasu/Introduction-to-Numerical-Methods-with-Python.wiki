@@ -17,6 +17,7 @@ Suppose we have a price variable which is a float, and you want to truncate to t
 decimal places.
 
 ```python
-formatted = "${.2f}" % price
+formatted = "${.2f}" % price   # price = 2.80000000012
 print(formatted)
+>$2.80
 ```
