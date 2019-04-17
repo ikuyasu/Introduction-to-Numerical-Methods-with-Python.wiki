@@ -11,3 +11,12 @@ The three greater-than sign is the prompt of the next command in the python shel
 ```python
 from filename import *
 ```
+
+## Print Formatting for Numbers
+Suppose we have a price variable which is a float, and you want to truncate to two
+decimal places.
+
+```python
+formatted = "${.2f}" % price
+print(formatted)
+```
